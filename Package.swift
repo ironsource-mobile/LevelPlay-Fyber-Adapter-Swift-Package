@@ -8,7 +8,7 @@ let package = Package(
     .library(name: "FyberAdapter", targets: ["FyberAdapter"]),
   ],
   dependencies: [
-    .package(url: "https://github.com/inner-active/DTExchangeSDK-iOS-SPM", exact: "8.5.3"),
+    .package(url: "https://github.com/DigitalTurbine/DTExchangeSDK-iOS-SPM", exact: "8.5.3"),
     .package(url: "https://github.com/ironsource-mobile/LevelPlay-Swift-Package", "9.0.0"..<"10.0.0"),
   ],
   targets: [
